@@ -1,0 +1,18 @@
+{
+  "name": "orca-skills",
+  "owner": {
+    "name": "Billy Fan"
+  },
+  "metadata": {
+    "description": "搭配 Orca 工作區使用的 Claude Code skills",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "orca-skills",
+      "description": "orca-poteto（開工作區交給 poteto-mode）與 orca-finish（收尾工作區）",
+      "source": "./",
+      "strict": false
+    }
+  ]
+}
